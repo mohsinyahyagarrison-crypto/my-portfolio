@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Mohsin Yahya — Software Engineer & AI Developer</title>
+  <meta name="description" content="Portfolio of Muhammad Mohsin Yahya — Software Engineering student specializing in AI Engineering, LLM fine-tuning, and full-stack development.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+<canvas id="particles-canvas"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">M.Y</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certifications">Certs</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-status"><span class="dot"></span> Open to Opportunities</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">🚀 Software Engineer & AI Developer</div>
+    <h1>Hi, I'm <span class="gradient-text">Mohsin Yahya</span></h1>
+    <p class="hero-desc">Software Engineering student with a strong foundation in Python, DSA, and AI Engineering. Experienced in LLM fine-tuning, fast AI-assisted prototyping, and building full-stack applications.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View Projects ↓</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="img-wrapper">
+      <img src="passport picture.png" alt="Muhammad Mohsin Yahya">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Building the Future with Code & AI</h2>
+      <div class="about-text">
+        <p>I'm Muhammad Mohsin Yahya, a 4th-semester BS Software Engineering student at the University of Management and Technology (UMT), Lahore. I specialize in AI Engineering, full-stack development, and translating complex business requirements into clean, working software.</p>
+        <p>My journey spans from fine-tuning large language models with LoRA to building encrypted vault systems and collaborative real-time editors. I believe in writing code that doesn't just work — it impresses.</p>
+      </div>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-card">
+        <div class="num">8+</div>
+        <div class="label">Technical Projects</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">7+</div>
+        <div class="label">Certifications</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">6+</div>
+        <div class="label">Technologies</div>
+      </div>
+      <div class="stat-card">
+        <div class="num">4th</div>
+        <div class="label">Semester @ UMT</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <div class="section-label">Technical Arsenal</div>
+    <h2 class="section-title">Skills & Technologies</h2>
+    <p class="section-desc">A diverse toolkit spanning AI/ML, full-stack development, systems programming, and security engineering.</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-category reveal">
+      <div class="icon" style="background:rgba(108,99,255,0.12)">🐍</div>
+      <h3>Programming Languages</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">C++ (OOP, DSA)</span>
+        <span class="skill-tag">Node.js</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">TypeScript</span>
+      </div>
+    </div>
+    <div class="skill-category reveal">
+      <div class="icon" style="background:rgba(0,212,170,0.12)">🤖</div>
+      <h3>AI Engineering</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">LLM Fine-Tuning (LoRA)</span>
+        <span class="skill-tag">Model Optimization</span>
+        <span class="skill-tag">Prompt Engineering</span>
+        <span class="skill-tag">AI Prototyping</span>
+      </div>
+    </div>
+    <div class="skill-category reveal">
+      <div class="icon" style="background:rgba(255,107,157,0.12)">🌐</div>
+      <h3>Web & Mobile</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">React</span>
+        <span class="skill-tag">React Native</span>
+        <span class="skill-tag">WebRTC</span>
+        <span class="skill-tag">Socket.io</span>
+        <span class="skill-tag">Streamlit</span>
+        <span class="skill-tag">GSAP</span>
+      </div>
+    </div>
+    <div class="skill-category reveal">
+      <div class="icon" style="background:rgba(255,187,51,0.12)">🔒</div>
+      <h3>Security & Tools</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Fernet Cryptography</span>
+        <span class="skill-tag">PBKDF2-HMAC-SHA256</span>
+        <span class="skill-tag">SQLite3</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">Agile</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal">
+    <div class="section-label">Featured Work</div>
+    <h2 class="section-title">Projects & Creations</h2>
+    <p class="section-desc">Each project represents a real problem solved with clean architecture and modern technology.</p>
+  </div>
+  <div class="projects-grid">
+
+    <!-- CodeBot -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(108,99,255,0.12)">🤖</div>
+        <span class="project-tag tag-ai">AI / ML</span>
+      </div>
+      <div class="project-body">
+        <h3>CodeBot — AI Code Assistant</h3>
+        <p>Fine-tuned AI assistant for Python code generation using LoRA with Qwen2.5-0.5B. Trained on 51 curated examples covering OOP, algorithms & advanced concepts with sub-1 second inference. 8MB adapter footprint for edge deployment.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Streamlit</span><span>Qwen2.5</span><span>LoRA</span><span>PyTorch</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Cyber-Vault -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(255,107,157,0.12)">🔐</div>
+        <span class="project-tag tag-security">Security</span>
+      </div>
+      <div class="project-body">
+        <h3>Admin Cyber-Vault</h3>
+        <p>Encrypted credential storage system using Fernet symmetric encryption and PBKDF2-HMAC-SHA256 key derivation with per-install salting. Custom SQLite re-indexing logic preserves data integrity after deletions.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Flask</span><span>Cryptography</span><span>SQLite3</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MyShare -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(66,165,245,0.12)">📱</div>
+        <span class="project-tag tag-mobile">Mobile</span>
+      </div>
+      <div class="project-body">
+        <h3>MyShare — File Distribution App</h3>
+        <p>Cross-platform mobile app for local network file distribution with live node mapping. Interactive network topology UI supporting multi-device selection and broadcast state logic.</p>
+        <div class="project-tech">
+          <span>React Native</span><span>Expo</span><span>TypeScript</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Collaborative Compiler -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(0,212,170,0.12)">💻</div>
+        <span class="project-tag tag-web">Web</span>
+      </div>
+      <div class="project-body">
+        <h3>Python Live Portal — Collaborative Editor</h3>
+        <p>Real-time collaborative code editor built with Socket.io and Monaco Editor. Multiple users can code simultaneously with live sync — perfect for pair programming sessions.</p>
+        <div class="project-tech">
+          <span>Node.js</span><span>Socket.io</span><span>Monaco Editor</span><span>Express</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cinema Management -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(255,187,51,0.12)">🎬</div>
+        <span class="project-tag tag-cpp">C++ OOP</span>
+      </div>
+      <div class="project-body">
+        <h3>Cinema Management System</h3>
+        <p>Full cinema booking system with UML-designed class hierarchies. Implements inheritance, polymorphism, student discounts, and age verification using clean C++ OOP principles.</p>
+        <div class="project-tech">
+          <span>C++</span><span>OOP</span><span>UML Design</span><span>Inheritance</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- InDrive Clone -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(108,99,255,0.12)">🚗</div>
+        <span class="project-tag tag-ai">Python</span>
+      </div>
+      <div class="project-body">
+        <h3>InDrive Clone — Ride Negotiation App</h3>
+        <p>Dual-window ride-sharing app simulating real-time fare negotiation between passenger and driver interfaces. Built with Tkinter MVC architecture and live counter-offer system.</p>
+        <div class="project-tech">
+          <span>Python</span><span>Tkinter</span><span>MVC</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fashion MNIST CNN -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(171,71,188,0.12)">🧠</div>
+        <span class="project-tag tag-ml">Deep Learning</span>
+      </div>
+      <div class="project-body">
+        <h3>Fashion-MNIST CNN Classifier</h3>
+        <p>Convolutional Neural Network for classifying Fashion-MNIST dataset with Conv2D layers, dropout regularization, and comprehensive visualization including confusion matrices and accuracy curves.</p>
+        <div class="project-tech">
+          <span>TensorFlow</span><span>Keras</span><span>NumPy</span><span>Seaborn</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trig Proof Visualizer -->
+    <div class="project-card reveal">
+      <div class="project-header">
+        <div class="project-icon" style="background:rgba(0,212,170,0.12)">📐</div>
+        <span class="project-tag tag-web">Interactive</span>
+      </div>
+      <div class="project-body">
+        <h3>Trigonometric Identity Visualizer</h3>
+        <p>Animated mathematical proof of sin²θ + cos²θ = 1 using Canvas API and GSAP. Features interactive unit circle with real-time triangle manipulation and step-by-step proof reveal.</p>
+        <div class="project-tech">
+          <span>JavaScript</span><span>Canvas API</span><span>GSAP</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="reveal">
+    <div class="section-label">Continuous Learning</div>
+    <h2 class="section-title">Certifications & Training</h2>
+    <p class="section-desc">Always expanding my knowledge through structured courses and professional development.</p>
+  </div>
+  <div class="certs-grid">
+    <div class="cert-card reveal">
+      <div class="cert-icon">🏫</div>
+      <div>
+        <h4>Python Programming Fundamentals</h4>
+        <span class="cert-source">LUMS Winter School — 2022</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">💻</div>
+      <div>
+        <h4>Python Development Training</h4>
+        <span class="cert-source">ICT Training — 2024</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🐍</div>
+      <div>
+        <h4>Learn to Code in Python 3: Beginner to Advanced</h4>
+        <span class="cert-source">Udemy — 2026</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">⚡</div>
+      <div>
+        <h4>C++ Training Crash Course</h4>
+        <span class="cert-source">Crunch Coding Institute, Udemy — 2026</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">👔</div>
+      <div>
+        <h4>Authentic Leadership</h4>
+        <span class="cert-source">Udemy — 2026</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🧠</div>
+      <div>
+        <h4>Prompt Engineering for Developers</h4>
+        <span class="cert-source">Structured prompting for rapid code generation</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">📋</div>
+      <div>
+        <h4>Foundations of Project Management</h4>
+        <span class="cert-source">Task scheduling & project lifecycle management</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🧭</div>
+      <div>
+        <h4>Intentional Leadership</h4>
+        <span class="cert-source">Udemy — 2026</span>
+      </div>
+    </div>
+    <div class="cert-card reveal">
+      <div class="cert-icon">🎤</div>
+      <div>
+        <h4>Business Leaders With Future Leaders</h4>
+        <span class="cert-source">UMT — 2025 — AI & Future-Ready Universities</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="reveal">
+    <div class="section-label">Academic Background</div>
+    <h2 class="section-title">Education</h2>
+    <p class="section-desc">Building a strong academic foundation alongside hands-on engineering experience.</p>
+  </div>
+  <div class="edu-timeline">
+
+    <div class="edu-card reveal">
+      <div class="edu-icon">🎓</div>
+      <div class="edu-info">
+        <h3>University of Management and Technology (UMT)</h3>
+        <div class="degree">Bachelor's Degree — Computer Software Engineering</div>
+        <div class="meta">Oct 2024 – Feb 2028 &nbsp;•&nbsp; Lahore, Pakistan</div>
+        <div class="coursework">
+          <span>C++</span>
+          <span>OOP</span>
+          <span>Data Structures & Algorithms</span>
+          <span>Open Source Software Development</span>
+          <span>Computer Networks</span>
+          <span>Human-Computer Interaction</span>
+          <span>Software Engineering</span>
+          <span>Information Security</span>
+          <span>Assembly Language</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-icon">🏛️</div>
+      <div class="edu-info">
+        <h3>Forman Christian College (A Chartered University)</h3>
+        <div class="degree">Intermediate — Pre-Engineering</div>
+        <div class="meta">Oct 2022 – Mar 2024 &nbsp;•&nbsp; Grade: A</div>
+        <p class="edu-desc">Spending my intermediate years at FCCU was an absolute chapter of a lifetime. As a Pre-Engineering student, I dove deep into the analytical worlds of physics and mathematics, but the true magic happened outside the classroom — controlling the tempo as a midfielder on the football field, cruising across campus learning to skateboard, and soaking in the historic, vibrant energy of the campus.</p>
+        <div class="coursework">
+          <span>Football Team</span>
+          <span>Math Society</span>
+          <span>Physics</span>
+          <span>Mathematics</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu-card reveal">
+      <div class="edu-icon">🏫</div>
+      <div class="edu-info">
+        <h3>Army Public School (APSACS)</h3>
+        <div class="degree">Matriculation — Biology, General</div>
+        <div class="meta">Apr 2008 – Mar 2022 &nbsp;•&nbsp; Grade: A</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-desc">Have a project idea, internship opportunity, or just want to chat about tech? Reach out!</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <a href="mailto:mohsin.yahyagarrison@gmail.com" class="contact-item">
+        <div class="ci-icon">✉️</div>
+        <div>
+          <div class="ci-label">Email</div>
+          <div class="ci-value">mohsin.yahyagarrison@gmail.com</div>
+        </div>
+      </a>
+      <a href="tel:+923219417558" class="contact-item">
+        <div class="ci-icon">📞</div>
+        <div>
+          <div class="ci-label">Phone</div>
+          <div class="ci-value">+92 321 9417558</div>
+        </div>
+      </a>
+      <div class="contact-item">
+        <div class="ci-icon">📍</div>
+        <div>
+          <div class="ci-label">Location</div>
+          <div class="ci-value">Lahore, Pakistan</div>
+        </div>
+      </div>
+      <a href="#" class="contact-item">
+        <div class="ci-icon">💼</div>
+        <div>
+          <div class="ci-label">LinkedIn</div>
+          <div class="ci-value">Muhammad Mohsin Yahya</div>
+        </div>
+      </a>
+      <a href="#" class="contact-item">
+        <div class="ci-icon">🐙</div>
+        <div>
+          <div class="ci-label">GitHub</div>
+          <div class="ci-value">View My Repositories</div>
+        </div>
+      </a>
+    </div>
+    <div class="contact-form reveal" style="justify-content:center;">
+      <p style="color:var(--text-secondary);font-size:0.95rem;margin-bottom:8px;">Prefer to connect directly? Reach out via:</p>
+      <a href="https://wa.me/923219417558" target="_blank" class="btn-primary" style="text-align:center;justify-content:center;background:#25D366;">
+        💬 Chat on WhatsApp
+      </a>
+      <a href="https://www.linkedin.com/in/mohsin-yahya" target="_blank" class="btn-primary" style="text-align:center;justify-content:center;background:#0A66C2;">
+        💼 Connect on LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Muhammad Mohsin Yahya. Crafted with precision.</p>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script>
+// ===== CURSOR GLOW =====
+const glow = document.getElementById('cursorGlow');
+document.addEventListener('mousemove', e => {
+  glow.style.left = e.clientX + 'px';
+  glow.style.top = e.clientY + 'px';
+});
+
+// ===== PARTICLES =====
+const canvas = document.getElementById('particles-canvas');
+const ctx = canvas.getContext('2d');
+let particles = [];
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+window.addEventListener('resize', resizeCanvas);
+resizeCanvas();
+
+class Particle {
+  constructor() { this.reset(); }
+  reset() {
+    this.x = Math.random() * canvas.width;
+    this.y = Math.random() * canvas.height;
+    this.size = Math.random() * 2 + 0.5;
+    this.speedX = (Math.random() - 0.5) * 0.4;
+    this.speedY = (Math.random() - 0.5) * 0.4;
+    this.opacity = Math.random() * 0.4 + 0.1;
+  }
+  update() {
+    this.x += this.speedX;
+    this.y += this.speedY;
+    if (this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+  }
+  draw() {
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(108,99,255,${this.opacity})`;
+    ctx.fill();
+  }
+}
+
+for (let i = 0; i < 80; i++) particles.push(new Particle());
+
+function animateParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => { p.update(); p.draw(); });
+  // Draw connections
+  for (let i = 0; i < particles.length; i++) {
+    for (let j = i + 1; j < particles.length; j++) {
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if (dist < 120) {
+        ctx.beginPath();
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.strokeStyle = `rgba(108,99,255,${0.06 * (1 - dist/120)})`;
+        ctx.stroke();
+      }
+    }
+  }
+  requestAnimationFrame(animateParticles);
+}
+animateParticles();
+
+// ===== NAVBAR SCROLL =====
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// ===== SCROLL REVEAL =====
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('active');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ===== SMOOTH NAV LINKS =====
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) target.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// ===== CONTACT FORM =====
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('contact-submit');
+  btn.textContent = '✓ Message Sent!';
+  btn.style.background = '#00d4aa';
+  setTimeout(() => {
+    btn.textContent = 'Send Message →';
+    btn.style.background = '';
+    e.target.reset();
+  }, 2500);
+}
+
+// ===== COUNTER ANIMATION =====
+const statNums = document.querySelectorAll('.stat-card .num');
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const text = el.textContent;
+      const match = text.match(/(\d+)/);
+      if (match) {
+        const target = parseInt(match[1]);
+        const suffix = text.replace(match[1], '');
+        let current = 0;
+        const step = Math.ceil(target / 30);
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) { current = target; clearInterval(timer); }
+          el.textContent = current + suffix;
+        }, 40);
+      }
+      statsObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+statNums.forEach(el => statsObserver.observe(el));
+</script>
+
+</body>
+</html>
